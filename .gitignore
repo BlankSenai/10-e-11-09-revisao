@@ -1,0 +1,11 @@
+/bin/
+/dist
+/build
+/coverage
+/logs
+/temp
+/uploads
+/public
+/static
+/templates
+/views
